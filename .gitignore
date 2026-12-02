@@ -398,3 +398,12 @@ README.html
 *.iml
 .idea
 .exercism
+
+# .NET build, test and IDE artifacts
+[Oo]bj/
+[Tt]est[Rr]esults/
+.vs/
+*.user
+*.suo
+*.nupkg
+*.snupkg
